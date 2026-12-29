@@ -22,7 +22,7 @@ android {
 
     buildTypes {
         debug {
-            buildConfigField("String", "API_BASE_URL", "\"https://hanphone.top/voice-teach/\"")
+            buildConfigField("String", "API_BASE_URL", "\"https://file.hanphone.cn/voice-teach/\"")
         }
         release {
             isMinifyEnabled = false

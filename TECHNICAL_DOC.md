@@ -204,7 +204,7 @@ public class CustomMessageAdapter extends RecyclerView.Adapter<CustomMessageAdap
 - **应用名称**: 言传声教
 
 ### 5.2 后端服务配置
-- **开发环境**: https://www.hanphone.top/aivoice/
+- **开发环境**: https://hanphone.cn/aivoice/
 - **接口版本**: v1
 
 ### 5.3 权限管理
